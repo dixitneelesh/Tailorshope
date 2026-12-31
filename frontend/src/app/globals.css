@@ -1,0 +1,617 @@
+/* BRAND COLORS */
+:root {
+    --green: #174d3b;
+    --green-light: #e8f0eb;
+    --gold: #d7ad62;
+    --cream: #f8f3e9;
+    --white: #ffffff;
+    --dark: #252b28;
+    --muted: #777d77;
+}
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+.navbar {
+    min-height: 78px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: var(--cream);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #103728;
+}
+
+.btn-small {
+    padding: 10px 17px;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--green);
+    border: 1px solid var(--green);
+}
+
+.btn-light {
+    background: var(--white);
+    color: var(--green);
+}
+
+/* HERO */
+.hero {
+    background: var(--cream);
+    min-height: 560px;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.eyebrow {
+    color: #a37d3e;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 6vw, 72px);
+    line-height: 1.08;
+    margin: 20px 0;
+}
+
+.hero-content > p {
+    max-width: 510px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.trust-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+    font-size: 11px;
+    color: var(--green);
+}
+
+/* HERO IMAGE PLACEHOLDER */
+.hero-visual {
+    position: relative;
+    padding: 15px;
+}
+
+.fashion-image {
+    height: 600px;
+    border-radius: 150px 150px 8px 8px;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 77, 59, 0.08),
+            rgba(23, 77, 59, 0.08)
+        ),
+        url("/images/hero-tailoring.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    left: auto;
+    color: white;
+    display: grid;
+    text-shadow: 0 2px 5px #333;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 0;
+    left: -20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px #00000015;
+}
+
+.floating-card span {
+    font-size: 30px;
+    color: var(--gold);
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* COMMON SECTIONS */
+.section {
+    padding: 80px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.impact h2,
+.tailor-cta h2 {
+    font-family: Georgia, serif;
+    color: var(--green);
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* CATEGORIES */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    border: 1px solid #eeeae2;
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.category-image {
+    height: 220px;
+    display: grid;
+    place-items: center;
+    font-size: 60px;
+    color: white;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.blouse {
+    background: linear-gradient(145deg, #c5a9a1, #805b57);
+}
+
+.kurti {
+    background: linear-gradient(145deg, #c5c4a4, #78876c);
+}
+
+.suit {
+    background: linear-gradient(145deg, #d2ad85, #966b50);
+}
+
+.lehenga {
+    background: linear-gradient(145deg, #bd9aaf, #81536e);
+}
+
+.category-card h3 {
+    color: var(--green);
+}
+
+.category-card p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 5px 0 12px;
+}
+
+.category-card a {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* PROCESS */
+.process {
+    background: #f9faf7;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step span {
+    display: inline-grid;
+    place-items: center;
+    background: var(--green-light);
+    color: var(--green);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.step h3 {
+    margin: 15px 0 8px;
+    color: var(--green);
+}
+
+.step p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* SOCIAL IMPACT */
+.impact {
+    padding: 75px 10%;
+    background: var(--green);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.impact h2 {
+    color: white;
+}
+
+.impact p {
+    max-width: 650px;
+    margin: 15px 0 25px;
+    color: #e1ebe5;
+}
+
+.impact-symbol {
+    font-size: 110px;
+    color: var(--gold);
+}
+
+/* FINAL CTA */
+.tailor-cta {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.tailor-cta p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+/* FOOTER */
+footer {
+    padding: 35px 7%;
+    text-align: center;
+    background: var(--cream);
+}
+
+footer p {
+    color: var(--green);
+    margin: 8px 0;
+}
+
+footer small {
+    color: var(--muted);
+}
+
+/* LOGIN PAGE */
+.login-section {
+    background: var(--cream);
+    min-height: calc(100vh - 200px);
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.login-info h1 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 4.5vw, 52px);
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.login-info > p {
+    color: var(--muted);
+    max-width: 440px;
+}
+
+.login-card {
+    background: var(--white);
+    border: 1px solid #eeeae2;
+    border-radius: 12px;
+    padding: 36px;
+    box-shadow: 0 10px 35px #0000000d;
+}
+
+.login-card h2 {
+    font-family: Georgia, serif;
+    color: var(--green);
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.login-subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.role-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    background: var(--cream);
+    padding: 5px;
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+.role-tab {
+    border: none;
+    background: transparent;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.role-tab.active {
+    background: var(--white);
+    color: var(--green);
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.login-form {
+    display: grid;
+    gap: 18px;
+}
+
+.form-group {
+    display: grid;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: var(--green);
+    font-weight: 600;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dfd8ca;
+    border-radius: 6px;
+    font-size: 14px;
+    color: var(--dark);
+    background: var(--white);
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: var(--green);
+}
+
+.password-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-input-wrap input {
+    padding-right: 60px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-status {
+    background: var(--green-light);
+    color: var(--green);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.login-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    text-align: center;
+}
+
+.login-footer-text {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.login-footer-text a {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.login-footer-text a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    nav {
+        display: none;
+    }
+
+    .hero,
+    .login-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid,
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .navbar {
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .hero,
+    .login-section {
+        padding: 45px 6%;
+    }
+
+    .login-card {
+        padding: 24px 20px;
+    }
+
+    .hero-visual {
+        padding: 5px;
+    }
+
+    .fashion-image {
+        height: 300px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .category-grid,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .impact {
+        padding: 50px 7%;
+    }
+
+    .impact-symbol {
+        display: none;
+    }
+}
