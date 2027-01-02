@@ -22,11 +22,11 @@ export default function HomePage() {
           </p>
 
           <div className="hero-buttons">
-            <Link href="/#tailors" className="btn">
+            <Link href="/tailors" className="btn">
               Find Your Tailor →
             </Link>
 
-            <Link href="/#categories" className="btn btn-outline">
+            <Link href="/catalogue" className="btn btn-outline">
               Explore Designs
             </Link>
           </div>
@@ -69,28 +69,28 @@ export default function HomePage() {
             <div className="category-image blouse">✿</div>
             <h3>Blouse</h3>
             <p>Traditional to designer styles</p>
-            <Link href="#">Explore Designs →</Link>
+            <Link href="/catalogue">Explore Designs →</Link>
           </article>
 
           <article className="category-card">
             <div className="category-image kurti">✿</div>
             <h3>Kurti</h3>
             <p>Elegant everyday fashion</p>
-            <Link href="#">Explore Designs →</Link>
+            <Link href="/catalogue">Explore Designs →</Link>
           </article>
 
           <article className="category-card">
             <div className="category-image suit">✿</div>
             <h3>Suit &amp; Salwar</h3>
             <p>Customised ethnic wear</p>
-            <Link href="#">Explore Designs →</Link>
+            <Link href="/catalogue">Explore Designs →</Link>
           </article>
 
           <article className="category-card">
             <div className="category-image lehenga">✿</div>
             <h3>Lehenga</h3>
             <p>Special occasion outfits</p>
-            <Link href="#">Explore Designs →</Link>
+            <Link href="/catalogue">Explore Designs →</Link>
           </article>
         </div>
       </section>
@@ -141,7 +141,7 @@ export default function HomePage() {
             women tailors with customers and supports their wellbeing.
           </p>
 
-          <Link href="#" className="btn btn-light">
+          <Link href="/login" className="btn btn-light">
             Join as a Tailor →
           </Link>
         </div>
@@ -155,7 +155,7 @@ export default function HomePage() {
         <p>
           Explore talented tailors and find the right match for your style.
         </p>
-        <Link href="#" className="btn">
+        <Link href="/tailors" className="btn">
           Discover Tailors →
         </Link>
       </section>

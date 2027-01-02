@@ -9,7 +9,7 @@ export default function Navbar() {
 
       <nav>
         <Link href="/#home">Home</Link>
-        <Link href="/#categories">Catalogue</Link>
+        <Link href="/catalogue">Catalogue</Link>
         <Link href="/#how">How It Works</Link>
         <Link href="/#impact">Our Mission</Link>
       </nav>
@@ -18,7 +18,7 @@ export default function Navbar() {
         <Link href="/login" className="login">
           Login
         </Link>
-        <Link href="/#tailors" className="btn btn-small">
+        <Link href="/tailors" className="btn btn-small">
           Find a Tailor
         </Link>
       </div>

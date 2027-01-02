@@ -2,9 +2,11 @@
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 export default function LoginPage() {
-  const [role, setRole] = useState<"customer" | "tailor">("customer");
+  const router = useRouter();
+  const [role, setRole] = useState<"customer" | "tailor" | "admin">("customer");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -16,9 +18,7 @@ export default function LoginPage() {
       setStatusMessage("Please enter both your email and password.");
       return;
     }
-    setStatusMessage(
-      `Welcome back! Signing in as ${role === "tailor" ? "a Tailor" : "a Customer"} (${email}).`
-    );
+    router.push(`/dashboard/${role}`);
   };
 
   return (
@@ -48,7 +48,11 @@ export default function LoginPage() {
             Choose your account type and enter your details.
           </p>
 
-          <div className="role-tabs" role="tablist" aria-label="Account type">
+          <div
+            className="role-tabs role-tabs-3"
+            role="tablist"
+            aria-label="Account type"
+          >
             <button
               type="button"
               role="tab"
@@ -66,6 +70,15 @@ export default function LoginPage() {
               onClick={() => setRole("tailor")}
             >
               Women Tailor
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={role === "admin"}
+              className={`role-tab ${role === "admin" ? "active" : ""}`}
+              onClick={() => setRole("admin")}
+            >
+              Admin
             </button>
           </div>
 
@@ -116,14 +129,15 @@ export default function LoginPage() {
             )}
 
             <button type="submit" className="btn login-submit">
-              Sign In →
+              Sign In to Dashboard →
             </button>
           </form>
 
           <p className="login-footer-text">
-            New to Tailorshope?{" "}
-            <Link href="/#tailors">Explore Tailors</Link> or{" "}
-            <Link href="/#impact">Join as a Tailor</Link>
+            Quick preview:{" "}
+            <Link href="/dashboard/customer">Customer</Link> •{" "}
+            <Link href="/dashboard/tailor">Tailor</Link> •{" "}
+            <Link href="/dashboard/admin">Admin</Link>
           </p>
         </div>
       </div>
